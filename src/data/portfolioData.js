@@ -176,6 +176,7 @@ export const portfolioData = {
       url: "https://zeuslearning.com/",
       featured: true,
       points: [
+        "Resolved a race condition in the Boost Learning application by eliminating shared mutable state across multithreaded teacher and student API requests, preventing user-role conflicts and ensuring accurate retrieval and display of both user lists in the Admin eBook-sharing workflow.",
         "Optimised the Get Institution Details API by eliminating unnecessary user data retrieval while preserving institution-specific filtering and count requirements, reducing response time from 66 seconds to 11.27 seconds (approximately 83% improvement).",
         "Upgraded Angular from version 7 to version 22, resolved UI regressions caused by the upgrade, and subsequently revamped the UI to deliver a redesigned user experience.",
         "Enabled safe deletion of resources such as assessments, courses, and eBooks across multiple applications through the central Passport application by developing APIs and stored procedures to validate student and teacher associations.",
@@ -220,6 +221,22 @@ export const portfolioData = {
 
   // Exactly the projects from Notion 🎯 Projects + verified Marksheet Management System
   projects: [
+    {
+      id: "school-management-system",
+      title: "School Management System (EduCloud)",
+      category: "Full Stack",
+      featured: true,
+      description:
+        "Architected a multi-tenant School Management System (EduCloud) with strict cross-school isolation across 24 PostgreSQL Row-Level Security tables, 8 RBAC/ABAC roles, 21 React/TypeScript feature modules, and 12 live Gemini AI tools.",
+      highlights: [
+        "Strict cross-school isolation across 24 PostgreSQL Row-Level Security tables using Java 25 ScopedValue and TenantAwareDataSource",
+        "Cognito OIDC JWT verification with hybrid 8-role RBAC/ABAC and Valkey caching on Spring Boot 4",
+        "21 React/TypeScript feature modules, 12 live Gemini AI tools, and async PDF/email workflows",
+      ],
+      technologies: ["Java 25", "Spring Boot 4", "React/TypeScript", "PostgreSQL", "Gemini API", "Cognito OIDC", "Valkey"],
+      github: "https://github.com/deep-govindvira/School-Management-System",
+      gradient: "from-violet-600 via-indigo-600 to-blue-600",
+    },
     {
       id: "deep-fake-detection",
       title: "Deep Fake Image Detection",
